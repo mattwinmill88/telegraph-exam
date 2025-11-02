@@ -1,0 +1,15 @@
+{
+	"name": "Python 3",
+	"dockerFile": "Dockerfile",
+	"customizations": {
+		"vscode": {
+			"extensions": [
+				"ms-python.black-formatter",
+				"ms-python.isort",
+				"hashicorp.terraform"
+			]
+		}
+	},
+	"remoteUser": "vscode"
+}
+
